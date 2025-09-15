@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link href="/static/css/styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <button onclick="changeTheme()" id="theme"><i class="fa-solid fa-moon"></i></button>
+    </header>
+     <main>
+        <div class="opts">
+          <div class="opt1">
+            <h3 id="text-color">Color</h3>
+            <select name="color" id="color">
+                <option value="black">Negro</option>
+                <option value="white">Blanco</option>
+                <option value="blue">Azul</option>
+                <option value="green">Verder</option>
+                <option value="yellow">Amarillo</option>
+            </select>
+        </div>
+        <div class="opt2">
+          <h3 id="text-font">Fuente</h3>
+          <select name="font" id="font">
+            <option value="Arial">Arial</option>
+            <option value="Tangerine">Tangerine</option>
+            <option value="'Helvetica', sans-serif">Helvetica</option>
+            <option value="Bebas Neue">Bebas Neue</option>
+            <option value="Kode Mono">Kode Mono</option>
+          </select>
+        </div>
+        </div>
+        <div>
+          <p id="text-title">Texto:</p>
+          <h1 id="text">Hello World :D</h1>
+        </div>
+        <div class="urls">
+          <h2>Enlaces Para Visitar</h2>
+          <ul>
+            <li><a href="https://fonts.google.com/"><i class="fa-solid fa-font"></i> Google Fonts 🖋️</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Cookie_(inform%C3%A1tica)"><i class="fa-solid fa-cookie-bite"></i> Wikipedia: Cookie 🍪</a></li>
+            <li><a href="https://www.youtube.com/watch?v=TA2LKy9yL90"><i class="fa-brands fa-youtube"></i> YouTube: Video 📺</a></li>
+            <li><a href="https://http.cat/"><i class="fa-solid fa-cat"></i> HTTP Cat 🐱</a></li>
+            <li><a href="https://github.com/romkatv/powerlevel10k?tab=readme-ov-file#installation"><i class="fa-brands fa-github"></i> Powerlevel10k 💻</a></li>
+            <li><a href="https://www.python.org/"><i class="fa-brands fa-python"></i> Python 🐍</a></li>
+          </ul>
+        </div>
+     </main>
+     <script src="/static/js/scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+* {
+    padding: 0;
+    margin: 0;
+    transition: color 0.3s ease; /* Transición suave */
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+.dark-theme {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+/* Los textos heredarán automáticamente el color del body */
+#text-color, #text-font, #text-title {
+    color: inherit; /* Heredar color del padre */
+}
+
+/* O puedes ser más específico */
+.dark-theme #text-color,
+.dark-theme #text-font,
+.dark-theme #text-title {
+    color: white;
+}
+
+/* Resto de tu CSS... */
+main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    position: relative;
+    width: 100%;
+}
+
+header button {
+    position: absolute;
+    right: 80px;
+    top: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: black;
+    color: white;
+}
+
+.opts {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.opt1, .opt2 h3{
+    text-align: center;
+}
+
+select {
+    margin: 10px;
+    width: 90px;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+.urls {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.urls h2 {
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+li a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+li {
+    list-style: none;
+    border: solid 1px black;
+    padding: 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+li:hover {
+    background-color: black;
+    color: white;
+}
